@@ -65,8 +65,6 @@ a{color:inherit}
 
 /* ── PROBLEM SECTION ─────────────────────────────────────────────── */
 .section{max-width:1180px;margin:0 auto;padding:4.5rem 2rem}
-.vid-wrap{max-width:960px;margin:0 auto;border-radius:var(--radius-xl);overflow:hidden;background:#F6F3E8;box-shadow:0 18px 50px rgba(28,26,20,.14);border:1px solid var(--cream-border)}
-.vid-wrap video{display:block;width:100%;height:auto}
 .section-narrow{max-width:760px}
 .section-eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:.75rem;text-align:center}
 .section-head{text-align:center;margin-bottom:3rem}
@@ -153,12 +151,25 @@ a{color:inherit}
 .phone-meta{text-align:center;padding:0 .875rem .5rem;border-bottom:.5px solid #E3E8EF;background:#fff}
 .phone-meta div{font-size:.6rem;color:#9EA8B3;line-height:1.5}
 
+/* delivered rich card (MMS image the recipient receives) */
+.dc-card{background:#FCFAF3;border:.5px solid #EEE8D8;border-radius:14px;padding:.6rem .6rem .6rem .7rem;display:flex;align-items:center;gap:.5rem;max-width:88%;align-self:flex-start}
+.dc-text{flex:1;min-width:0}
+.dc-merchant{font-size:.42rem;letter-spacing:.1em;text-transform:uppercase;color:#6B6558;margin-bottom:.3rem}
+.dc-status{display:flex;align-items:center;gap:.25rem;font-size:.82rem;font-weight:800;color:#1C1A14;line-height:1;margin-bottom:.3rem}
+.dc-check{width:13px;height:13px;border-radius:50%;background:#2F8A5B;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.dc-item{font-size:.56rem;color:#1C1A14;line-height:1.3}
+.dc-from{font-size:.48rem;color:#6B6558;margin-top:.1rem}
+.dc-cta{font-size:.48rem;font-weight:700;color:#2F8A5B;margin-top:.35rem}
+.dc-img{width:58px;height:58px;border-radius:8px;background:#F3EDE3;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 /* gifter phone */
 .gifter-messages{padding:.75rem;min-height:130px;display:flex;flex-direction:column;gap:.5rem}
 .gifter-bubble{background:#E3E8EF;border-radius:14px 14px 14px 3px;padding:.5rem .7rem;font-size:.7rem;color:#1C1A14;line-height:1.5;max-width:88%;align-self:flex-start}
 .gifter-bubble2{background:#E3E8EF;border-radius:14px 14px 14px 3px;padding:.5rem .7rem;font-size:.7rem;color:#1C1A14;line-height:1.5;max-width:88%;align-self:flex-start;display:none}
 .gifter-photo-bubble{border-radius:14px 14px 14px 3px;overflow:hidden;max-width:88%;align-self:flex-start;display:none}
-.gifter-photo-inner{background:#E3E8EF;height:64px;display:flex;align-items:center;justify-content:center;border-bottom:.5px solid #D5DAE1}
+.gifter-photo-inner{background:#E3E8EF;height:140px;display:flex;border-bottom:.5px solid #D5DAE1}
+.gifter-photo-inner svg{display:block;width:100%;height:100%}
+.typed-thumb{width:26px;height:26px;border-radius:5px;overflow:hidden;flex-shrink:0;margin-right:.4rem}
+.typed-thumb svg{display:block;width:100%;height:100%}
 .gifter-photo-caption{background:#E3E8EF;padding:.4rem .7rem;font-size:.62rem;color:#1C1A14;font-style:italic}
 .gifter-msg-timestamp{text-align:center;font-size:.6rem;color:#9EA8B3;margin:.5rem 0}
 .gifter-input-bar{border-top:.5px solid #E3E8EF;padding:.5rem .75rem;display:flex;align-items:center;gap:.5rem}
@@ -273,7 +284,7 @@ footer{border-top:1px solid var(--cream-border);padding:3rem 2rem 2.5rem;margin-
   <h1>Delivery notifications that <em>close the loop.</em></h1>
   <p>SendingThx turns a carrier's "delivered" scan into a two-way moment — an instant alert to the recipient, a confirmation to the sender, and an easy way to say thank you. No app. No sign-up. Just a text.</p>
   <div class="hero-ctas">
-    <a href="#video" class="btn btn-gold">Watch the demo →</a>
+    <a href="#demo" class="btn btn-gold">Check it out →</a>
     <a href="#how" class="btn btn-outline">How it works</a>
   </div>
 </header>
@@ -285,19 +296,6 @@ footer{border-top:1px solid var(--cream-border);padding:3rem 2rem 2.5rem;margin-
     <span>Real-Time Gratitude</span> • Delivered. Confirmed. Felt. • <span>Next-Gen Thank You</span> • Did You Say Thx Yet? • <span>Loop Closed</span> • Real-Time Gratitude • Delivered. Confirmed. Felt. • <span>Next-Gen Thank You</span> • Did You Say Thx Yet? • <span>Loop Closed</span> •
   </div>
 </div>
-
-<!-- ══ VIDEO ════════════════════════════════════════════════════════ -->
-<section class="section" id="video">
-  <div class="section-eyebrow">See how it works</div>
-  <div class="section-head">
-    <h2>From checkout to thank-you. <em>In 45 seconds.</em></h2>
-  </div>
-  <div class="vid-wrap">
-    <video controls playsinline preload="metadata" poster="/media/SendingThx_demo_poster.jpg" aria-label="SendingThx demo: checkout opt-in, delivery texts, and the thank-you reply">
-      <source src="/media/SendingThx_demo.mp4" type="video/mp4">
-    </video>
-  </div>
-</section>
 
 <!-- ══ PROBLEM ══════════════════════════════════════════════════════ -->
 <section class="section section-narrow" style="margin:0 auto">
@@ -409,6 +407,16 @@ footer{border-top:1px solid var(--cream-border);padding:3rem 2rem 2.5rem;margin-
               <div>Today, 2:23 PM</div>
             </div>
             <div class="gifter-messages">
+              <div class="dc-card" role="img" aria-label="Delivered card: Birthday flowers from Bob Smith">
+                <div class="dc-text">
+                  <div class="dc-merchant">Green Garden Florist</div>
+                  <div class="dc-status"><span class="dc-check"><svg width="7" height="7" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4,12 10,18 20,6"/></svg></span>Delivered</div>
+                  <div class="dc-item">Birthday flowers</div>
+                  <div class="dc-from">From Bob Smith</div>
+                  <div class="dc-cta">Send a thank-you below</div>
+                </div>
+                <div class="dc-img"><svg width="38" height="38" viewBox="0 0 48 48"><rect x="8" y="20" width="32" height="22" rx="2" fill="#6DB3AE"/><rect x="5" y="14" width="38" height="8" rx="2" fill="#7DC0BB"/><rect x="22" y="14" width="4" height="28" fill="#fff"/><path d="M24 14c-3-6-10-6-9-2s6 2 9 2zM24 14c3-6 10-6 9-2s-6 2-9 2z" fill="none" stroke="#fff" stroke-width="2.2"/></svg></div>
+              </div>
               <div class="gifter-bubble">Bob Smith sent Rose birthday flowers from Green Garden Florist - just delivered!<br><br>Reply to this text to thank Bob. One-time msg sent at Bob's request. Reply STOP to opt out.<br><br>Bob left you a note: <span style="text-decoration:underline">go.sendingthx.com/t/8fK2mQ</span></div>
             </div>
             <div class="gifter-input-bar">
@@ -446,11 +454,51 @@ footer{border-top:1px solid var(--cream-border);padding:3rem 2rem 2.5rem;margin-
               <div>Today, 2:23 PM</div>
             </div>
             <div class="gifter-messages">
+              <div class="dc-card" role="img" aria-label="Delivered card: Birthday flowers from Bob Smith">
+                <div class="dc-text">
+                  <div class="dc-merchant">Green Garden Florist</div>
+                  <div class="dc-status"><span class="dc-check"><svg width="7" height="7" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><polyline points="4,12 10,18 20,6"/></svg></span>Delivered</div>
+                  <div class="dc-item">Birthday flowers</div>
+                  <div class="dc-from">From Bob Smith</div>
+                  <div class="dc-cta">Send a thank-you below</div>
+                </div>
+                <div class="dc-img"><svg width="38" height="38" viewBox="0 0 48 48"><rect x="8" y="20" width="32" height="22" rx="2" fill="#6DB3AE"/><rect x="5" y="14" width="38" height="8" rx="2" fill="#7DC0BB"/><rect x="22" y="14" width="4" height="28" fill="#fff"/><path d="M24 14c-3-6-10-6-9-2s6 2 9 2zM24 14c3-6 10-6 9-2s-6 2-9 2z" fill="none" stroke="#fff" stroke-width="2.2"/></svg></div>
+              </div>
               <div class="gifter-bubble">Bob Smith sent Rose birthday flowers from Green Garden Florist - just delivered!<br><br>Reply to this text to thank Bob. One-time msg sent at Bob's request. Reply STOP to opt out.<br><br>Bob left you a note: <span style="text-decoration:underline">go.sendingthx.com/t/8fK2mQ</span></div>
             </div>
             <div class="gifter-input-bar">
               <div class="typed-input" id="rec-typed-text">Made my day! Love you so much, Bob 💕<span class="typing-cursor"></span></div>
-              <div class="typed-input" id="rec-typed-photo" style="display:none">📷&nbsp;<em>photo attached</em><span class="typing-cursor"></span></div>
+              <div class="typed-input" id="rec-typed-photo" style="display:none"><span class="typed-thumb"><svg width="26" height="26" viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="bgt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E9D7"/><stop offset=".6" stop-color="#EBD3B8"/><stop offset="1" stop-color="#D9BC9C"/></linearGradient>
+<linearGradient id="tbt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B98A62"/><stop offset="1" stop-color="#94673F"/></linearGradient>
+<linearGradient id="vst" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#CFE3E6" stop-opacity=".75"/><stop offset=".5" stop-color="#F4FAFB" stop-opacity=".9"/><stop offset="1" stop-color="#BBD4D8" stop-opacity=".75"/></linearGradient>
+<radialGradient id="ltt" cx=".2" cy=".1" r=".8"><stop offset="0" stop-color="#FFF8EC" stop-opacity=".9"/><stop offset="1" stop-color="#FFF8EC" stop-opacity="0"/></radialGradient>
+<radialGradient id="rpt"><stop offset="0" stop-color="#C2185B"/><stop offset=".55" stop-color="#E5527D"/><stop offset="1" stop-color="#F48FB1"/></radialGradient>
+<radialGradient id="ryt"><stop offset="0" stop-color="#F5A623"/><stop offset=".6" stop-color="#FFD166"/><stop offset="1" stop-color="#FFE6A3"/></radialGradient>
+<radialGradient id="rwt"><stop offset="0" stop-color="#E9D8C8"/><stop offset=".6" stop-color="#FBF4EC"/><stop offset="1" stop-color="#FFFFFF"/></radialGradient>
+</defs>
+<rect width="200" height="150" fill="url(#bgt)"/>
+<rect x="128" y="0" width="60" height="78" rx="3" fill="#FFF6E6" opacity=".55"/>
+<line x1="158" y1="0" x2="158" y2="78" stroke="#E2CBB0" stroke-width="2"/>
+<rect y="112" width="200" height="38" fill="url(#tbt)"/>
+<ellipse cx="100" cy="118" rx="34" ry="5" fill="#000" opacity=".15"/>
+<g stroke="#4F7A43" stroke-width="2.2" fill="none"><path d="M100 115 L92 60"/><path d="M100 115 L104 55"/><path d="M100 115 L118 64"/><path d="M100 115 L80 70"/><path d="M100 115 L112 72"/></g>
+<g fill="#5E8C4F"><ellipse cx="72" cy="62" rx="13" ry="5" transform="rotate(-35 72 62)"/><ellipse cx="128" cy="60" rx="13" ry="5" transform="rotate(30 128 60)"/><ellipse cx="80" cy="44" rx="11" ry="4" transform="rotate(-60 80 44)"/><ellipse cx="124" cy="40" rx="11" ry="4" transform="rotate(55 124 40)"/></g>
+<g fill="#7FA56C"><ellipse cx="66" cy="76" rx="11" ry="4" transform="rotate(-15 66 76)"/><ellipse cx="135" cy="75" rx="11" ry="4" transform="rotate(20 135 75)"/></g>
+<circle cx="86" cy="52" r="13" fill="url(#rwt)"/><path d="M80 52a6 6 0 0 1 12 0M83 49a3 3 0 0 1 6 0" stroke="#D9C2AE" stroke-width="1.2" fill="none"/>
+<circle cx="118" cy="56" r="12" fill="url(#ryt)"/><path d="M112 56a6 6 0 0 1 12 0M115 53a3 3 0 0 1 6 0" stroke="#D98E10" stroke-width="1.2" fill="none"/>
+<circle cx="102" cy="40" r="15" fill="url(#rpt)"/><path d="M95 40a7 7 0 0 1 14 0M98 37a4 4 0 0 1 8 0M100 43a2 2 0 0 0 4 0" stroke="#A3124A" stroke-width="1.3" fill="none"/>
+<circle cx="76" cy="68" r="10" fill="url(#rpt)"/><path d="M71 68a5 5 0 0 1 10 0" stroke="#A3124A" stroke-width="1.1" fill="none"/>
+<circle cx="128" cy="72" r="10" fill="url(#rpt)"/><path d="M123 72a5 5 0 0 1 10 0" stroke="#A3124A" stroke-width="1.1" fill="none"/>
+<circle cx="102" cy="66" r="11" fill="url(#rwt)"/><path d="M97 66a5 5 0 0 1 10 0" stroke="#D9C2AE" stroke-width="1.1" fill="none"/>
+<g fill="#FFFFFF" opacity=".9"><circle cx="66" cy="54" r="2"/><circle cx="70" cy="48" r="1.6"/><circle cx="136" cy="50" r="2"/><circle cx="140" cy="58" r="1.6"/><circle cx="92" cy="28" r="1.6"/><circle cx="114" cy="30" r="1.8"/></g>
+<path d="M84 80 L116 80 L112 116 Q100 120 88 116 Z" fill="url(#vst)" stroke="#AFCBD0" stroke-width="1"/>
+<path d="M86 96 L114 96 L112 116 Q100 120 88 116 Z" fill="#BFDDE2" opacity=".55"/>
+<rect x="88" y="82" width="3" height="30" rx="1.5" fill="#fff" opacity=".7"/>
+<g transform="rotate(-8 150 108)"><rect x="136" y="98" width="30" height="20" rx="2" fill="#FFFDF8"/><path d="M141 106h20M141 111h14" stroke="#C9A24A" stroke-width="1.2"/></g>
+<rect width="200" height="150" fill="url(#ltt)"/>
+</svg></span><em>photo attached</em><span class="typing-cursor"></span></div>
               <div class="gifter-send-btn">
                 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22,2 15,22 11,13 2,9 22,2"/></svg>
               </div>
@@ -488,9 +536,37 @@ footer{border-top:1px solid var(--cream-border);padding:3rem 2rem 2.5rem;margin-
               <div class="gifter-msg-timestamp">Today, 2:41 PM</div>
               <div class="gifter-bubble2" id="gif-bubble2" style="display:block">Rose Martin said "Made my day! Love you so much, Bob 💕" - relayed via SendingThx.</div>
               <div class="gifter-photo-bubble" id="gif-photo-bubble">
-                <div class="gifter-photo-inner">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8A8270" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21,15 16,10 5,21"/></svg>
-                </div>
+                <div class="gifter-photo-inner"><svg width="100%" height="100%" viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E9D7"/><stop offset=".6" stop-color="#EBD3B8"/><stop offset="1" stop-color="#D9BC9C"/></linearGradient>
+<linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B98A62"/><stop offset="1" stop-color="#94673F"/></linearGradient>
+<linearGradient id="vsg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#CFE3E6" stop-opacity=".75"/><stop offset=".5" stop-color="#F4FAFB" stop-opacity=".9"/><stop offset="1" stop-color="#BBD4D8" stop-opacity=".75"/></linearGradient>
+<radialGradient id="ltg" cx=".2" cy=".1" r=".8"><stop offset="0" stop-color="#FFF8EC" stop-opacity=".9"/><stop offset="1" stop-color="#FFF8EC" stop-opacity="0"/></radialGradient>
+<radialGradient id="rpg"><stop offset="0" stop-color="#C2185B"/><stop offset=".55" stop-color="#E5527D"/><stop offset="1" stop-color="#F48FB1"/></radialGradient>
+<radialGradient id="ryg"><stop offset="0" stop-color="#F5A623"/><stop offset=".6" stop-color="#FFD166"/><stop offset="1" stop-color="#FFE6A3"/></radialGradient>
+<radialGradient id="rwg"><stop offset="0" stop-color="#E9D8C8"/><stop offset=".6" stop-color="#FBF4EC"/><stop offset="1" stop-color="#FFFFFF"/></radialGradient>
+</defs>
+<rect width="200" height="150" fill="url(#bgg)"/>
+<rect x="128" y="0" width="60" height="78" rx="3" fill="#FFF6E6" opacity=".55"/>
+<line x1="158" y1="0" x2="158" y2="78" stroke="#E2CBB0" stroke-width="2"/>
+<rect y="112" width="200" height="38" fill="url(#tbg)"/>
+<ellipse cx="100" cy="118" rx="34" ry="5" fill="#000" opacity=".15"/>
+<g stroke="#4F7A43" stroke-width="2.2" fill="none"><path d="M100 115 L92 60"/><path d="M100 115 L104 55"/><path d="M100 115 L118 64"/><path d="M100 115 L80 70"/><path d="M100 115 L112 72"/></g>
+<g fill="#5E8C4F"><ellipse cx="72" cy="62" rx="13" ry="5" transform="rotate(-35 72 62)"/><ellipse cx="128" cy="60" rx="13" ry="5" transform="rotate(30 128 60)"/><ellipse cx="80" cy="44" rx="11" ry="4" transform="rotate(-60 80 44)"/><ellipse cx="124" cy="40" rx="11" ry="4" transform="rotate(55 124 40)"/></g>
+<g fill="#7FA56C"><ellipse cx="66" cy="76" rx="11" ry="4" transform="rotate(-15 66 76)"/><ellipse cx="135" cy="75" rx="11" ry="4" transform="rotate(20 135 75)"/></g>
+<circle cx="86" cy="52" r="13" fill="url(#rwg)"/><path d="M80 52a6 6 0 0 1 12 0M83 49a3 3 0 0 1 6 0" stroke="#D9C2AE" stroke-width="1.2" fill="none"/>
+<circle cx="118" cy="56" r="12" fill="url(#ryg)"/><path d="M112 56a6 6 0 0 1 12 0M115 53a3 3 0 0 1 6 0" stroke="#D98E10" stroke-width="1.2" fill="none"/>
+<circle cx="102" cy="40" r="15" fill="url(#rpg)"/><path d="M95 40a7 7 0 0 1 14 0M98 37a4 4 0 0 1 8 0M100 43a2 2 0 0 0 4 0" stroke="#A3124A" stroke-width="1.3" fill="none"/>
+<circle cx="76" cy="68" r="10" fill="url(#rpg)"/><path d="M71 68a5 5 0 0 1 10 0" stroke="#A3124A" stroke-width="1.1" fill="none"/>
+<circle cx="128" cy="72" r="10" fill="url(#rpg)"/><path d="M123 72a5 5 0 0 1 10 0" stroke="#A3124A" stroke-width="1.1" fill="none"/>
+<circle cx="102" cy="66" r="11" fill="url(#rwg)"/><path d="M97 66a5 5 0 0 1 10 0" stroke="#D9C2AE" stroke-width="1.1" fill="none"/>
+<g fill="#FFFFFF" opacity=".9"><circle cx="66" cy="54" r="2"/><circle cx="70" cy="48" r="1.6"/><circle cx="136" cy="50" r="2"/><circle cx="140" cy="58" r="1.6"/><circle cx="92" cy="28" r="1.6"/><circle cx="114" cy="30" r="1.8"/></g>
+<path d="M84 80 L116 80 L112 116 Q100 120 88 116 Z" fill="url(#vsg)" stroke="#AFCBD0" stroke-width="1"/>
+<path d="M86 96 L114 96 L112 116 Q100 120 88 116 Z" fill="#BFDDE2" opacity=".55"/>
+<rect x="88" y="82" width="3" height="30" rx="1.5" fill="#fff" opacity=".7"/>
+<g transform="rotate(-8 150 108)"><rect x="136" y="98" width="30" height="20" rx="2" fill="#FFFDF8"/><path d="M141 106h20M141 111h14" stroke="#C9A24A" stroke-width="1.2"/></g>
+<rect width="200" height="150" fill="url(#ltg)"/>
+</svg></div>
                 <div class="gifter-photo-caption">Rose Martin sent a photo reply to your gift, relayed via SendingThx.</div>
               </div>
             </div>
