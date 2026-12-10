@@ -440,11 +440,11 @@ tr:last-child td{border-bottom:none}
       right = `<div class="cs-wait"><b>Not delivered yet</b><span>The moment the driver taps Delivered, ${esc(D)}${o.mode === 'forward' ? '' : ` and ${esc(R)}`} get a text with the photo, and it shows up here.</span></div>`;
     } else {
       const senderText = o.mode === 'forward'
-        ? `SendingThx: ${o.rec}'s ${o.say} just arrived! Tap to send ${R} the delivered note from your phone: [link]`
-        : `SendingThx: ${o.rec}'s ${o.say} just arrived! We'll text you if they reply - no guarantee they will. One-time alert. Msg & data rates may apply. Help: support@sendingthx.com. Reply HELP for help, STOP to opt out.`;
+        ? `SendingThx: ${o.rec}'s gift just arrived! Tap to send ${R} the delivered note from your phone: [link]`
+        : `SendingThx: ${o.rec}'s gift just arrived! We'll text you if they reply - no guarantee they will. One-time alert. Msg & data rates may apply. Help: support@sendingthx.com. Reply HELP for help, STOP to opt out.`;
       const recText = o.mode === 'forward'
-        ? `${o.sender} sent you ${o.say} - just delivered! Tap to see the photo and send a thank-you: [link]`
-        : `${o.sender} sent ${R} ${o.say} - just delivered!\n\nReply to this text to thank ${D}. One-time msg sent at ${D}'s request. Reply STOP to opt out.\n\nOr tap to pick a quick reply or send a photo: [link]`;
+        ? `${o.sender} sent you a gift - just delivered! Tap to see the photo and send a thank-you: [link]`
+        : `${o.sender} sent ${R} a gift - just delivered!\n\nReply to this text to thank ${D}. One-time msg sent at ${D}'s request. Reply STOP to opt out.\n\nOr tap to pick a quick reply or send a photo: [link]`;
       const head = o.mode === 'forward'
         ? (o.fwd ? `What ${esc(R)} got from ${esc(D)}'s phone at ${o.fwd}` : `${esc(D)} hasn't shared it with ${esc(R)} yet`)
         : `What ${esc(R)} saw in their texts at ${o.at}`;

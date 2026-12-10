@@ -363,12 +363,12 @@ function updateSmsPreview() {
   // detail end users have no reason to see.
   const link = 'sendingthx.com/t/••••••••••••••••';
 
-  const recipientBody = `${senderName} sent ${addressee} ${giftDesc} - just delivered!\n\nReply to this text to thank ${senderFirstOnly}. One-time msg sent at ${senderFirstOnly}'s request. Reply STOP to opt out.\n\n${(window.SendingThxConsentData && window.SendingThxConsentData().giftNote) ? `${senderFirstOnly} left you a note: ${link}` : `Or tap to pick a quick reply or send a photo: ${link}`}`;
+  const recipientBody = `${senderName} sent ${addressee} a gift - just delivered!\n\nReply to this text to thank ${senderFirstOnly}. One-time msg sent at ${senderFirstOnly}'s request. Reply STOP to opt out.\n\n${(window.SendingThxConsentData && window.SendingThxConsentData().giftNote) ? `${senderFirstOnly} left you a note: ${link}` : `Or tap to pick a quick reply or send a photo: ${link}`}`;
   // Matches the backend's gifter confirmation: "{Recipient}'s {item} just
   // arrived!" with any leading "a"/"an" dropped from the item, so it never
   // reads "Your a ..." or "Jim's a ...".
   const giftDescNoArticle = giftDesc.replace(/^(a|an)\s+/i, '');
-  const senderBody = `SendingThx: ${addressee}'s ${giftDescNoArticle} just arrived! We'll text you if they reply - no guarantee they will. One-time alert. Msg & data rates may apply. Help: support@sendingthx.com. Reply HELP for help, STOP to opt out.`;
+  const senderBody = `SendingThx: ${addressee}'s gift just arrived! We'll text you if they reply - no guarantee they will. One-time alert. Msg & data rates may apply. Help: support@sendingthx.com. Reply HELP for help, STOP to opt out.`;
 
   document.getElementById('preview-recipient').textContent = recipientBody;
   document.getElementById('preview-sender').textContent = senderBody;
